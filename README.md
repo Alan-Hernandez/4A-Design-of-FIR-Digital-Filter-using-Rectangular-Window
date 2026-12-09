@@ -7,6 +7,7 @@
 PC installed with SCILAB. 
 
 # PROGRAM: 
+```
 clear;
 close;
 
@@ -92,7 +93,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 <img width="1917" height="892" alt="image" src="https://github.com/user-attachments/assets/297ecb72-b2b5-4a88-958b-ba98fa0e584f" />
 
@@ -106,7 +107,7 @@ Thus design of HIGH pass FIR digital filter using-Rectangular-Window waveforms w
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -143,7 +144,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 <img width="1917" height="893" alt="image" src="https://github.com/user-attachments/assets/0633be88-a7a0-4125-b6f8-a6c93f0b745b" />
 
@@ -157,7 +158,7 @@ Thus design of BAND pass FIR digital filter using-Rectangular-Window waveforms w
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -194,7 +195,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="892" alt="image" src="https://github.com/user-attachments/assets/6a52e341-a44f-4758-a435-6a877a60d228" />
