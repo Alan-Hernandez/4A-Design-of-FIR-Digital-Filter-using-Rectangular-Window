@@ -40,6 +40,12 @@ xlabel( ' Normalized Digital Frequency W' );
 ylabel( 'Magnitude in dB'); 
 title('Frequency Response of FIR HPF using Rectangular Window'); 
 ```
+# CALCULATION: 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/d20b6241-ea6f-4eb2-9372-a80ad18cd548" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/039674e5-2a34-4072-8fb8-10ae2bdf7ae4" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/a7d23bc2-9404-4322-a7ee-a7cee538895c" />
+<img width="262" height="47" alt="image" src="https://github.com/user-attachments/assets/5996beac-ace8-4a59-b1dd-862b9b41c780" />
+
 # OUTPUT: 
 <img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 10 31 20 AM" src="https://github.com/user-attachments/assets/dcf2dbbc-07fb-4561-b928-e8b5bd517e4d" />
 
