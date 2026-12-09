@@ -8,43 +8,41 @@ PC installed with SCILAB.
 
 # PROGRAM: 
 ```
-clear;
-close;
-
-N = 21;               
-wc = %pi / 2;         
-alpha = (N - 1) / 2;  
-
-hd = zeros(1, N);
-for n = 0 : N-1
-    if n == alpha then
-        hd(n+1) = wc / %pi;
-    else
-        hd(n+1) = sin(wc * (n - alpha)) / (%pi * (n - alpha));
-    end
-end
-
-w = ones(1, N);      
-
-h = hd .* w;         
-
-[H, w_freq] = frmag(h, 256); 
-
-figure;
-subplot(2, 1, 1);
-plot2d3(0:N-1, h);          
-plot(0:N-1, h, 'ro');       
-xtitle('Impulse Response', 'n', 'h(n)');
-xgrid(1);
-
-subplot(2, 1, 2);
-H_dB = 20 * log10(H);       
-plot(w_freq, H_dB);
-xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
-xgrid(1);
-
+clc ; 
+close ; 
+M=input('Enter the Odd Filter Length ='); 
+Wc=input('Enter the Digital Cut off frequency ='); 
+alpha= (M -1)/2 // Center Value 
+for n = 1:M 
+if (n ==alpha+1) 
+hd(n)=1-Wc/ %pi ; 
+else 
+hd(n) =-sin(Wc *((n -1)-alpha)) /(((n -1)-alpha)*%pi); 
+end 
+end 
+// Rectangular Window 
+for n = 1:M 
+W(n) =1; 
+end 
+//Windowing filter coefficients 
+h = hd.*W; 
+disp(h,'Filter Coefficients are') 
+[hzm,fr]= frmag (h,256) ; 
+subplot(2 ,1 ,1) 
+plot(2*fr, hzm) 
+xlabel( ' Normalized Digital Frequency w'); 
+ylabel( 'Magnitude '); 
+title( ' Frequency Response of  FIR LPF using Rectangular Window ') 
+hzm_dB = 20* log10 (hzm); 
+subplot (2 ,1 ,2); 
+plot(2*fr , hzm_dB); 
+xlabel( ' Normalized Digital Frequency W' ); 
+ylabel( 'Magnitude in dB'); 
+title('Frequency Response of FIR HPF using Rectangular Window'); 
+```
 # OUTPUT: 
-<img width="1917" height="887" alt="image" src="https://github.com/user-attachments/assets/563dd910-4329-40c0-9e1c-f67b93225ad4" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 10 31 20 AM" src="https://github.com/user-attachments/assets/dcf2dbbc-07fb-4561-b928-e8b5bd517e4d" />
+
 
 
 # RESULT: 
